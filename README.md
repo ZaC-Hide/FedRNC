@@ -13,9 +13,11 @@ After downloading, extract it and place the folder as follows：
 
 ## Data partitioning file：
 To create your own data partitioning file:
+
       python split_dataset.py 
 
 The generated .pkl file should be placed in:
+
       "datasets/PreciseFCL"
 
 
