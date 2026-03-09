@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=2 python main.py --dataset imagenet --algorithm avg --target_dir_name output --num_glob_iters 48 --data_split_file "imgnet1001_split_cn4_tn6_cet16_cs2_s2571.pkl"
